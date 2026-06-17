@@ -1,0 +1,518 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Automazy | Engenharia de Automação & IA Corporativa</title>
+    <meta
+      name="description"
+      content="Consultoria global em Inteligência Artificial e automação. Arquitetamos infraestruturas autônomas escaláveis e seguras para revolucionar operações corporativas."
+    />
+
+    <link rel="icon" type="image/png" href="assets/favicon.png" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Space+Grotesk:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+    <script src="https://code.iconify.design/3/3.1.0/iconify.min.js"></script>
+
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+
+  <body class="dark-theme loading">
+    <!-- Cinematic Global Background -->
+    <div class="cinematic-bg">
+      <canvas id="neural-flow-canvas"></canvas>
+      <div class="vignette-overlay"></div>
+    </div>
+
+    <!-- Header -->
+    <header class="site-header fade-in">
+      <div class="header-inner">
+        <a href="#" class="brand-logo">
+          <img
+            src="assets/logo_transparent.png"
+            alt="Automazy"
+            class="logo-img"
+          />
+        </a>
+        <nav class="main-nav">
+          <a href="#">Início</a>
+          <a href="#arquitetura">Arquitetura</a>
+          <a href="#ecossistema">Ecossistema</a>
+          <a href="#metodo">Método</a>
+          <a href="#infraestrutura">Infra</a>
+        </nav>
+        <div class="header-actions">
+          <a href="#contato" class="btn-premium btn-sm magnetic"
+            >Iniciar Projeto</a
+          >
+        </div>
+      </div>
+    </header>
+
+    <!-- Global Connection Flow Lines -->
+    <div class="global-flow-line left-line"></div>
+    <div class="global-flow-line right-line"></div>
+
+    <!-- Hero Cinematic -->
+    <main>
+      <section class="hero-cinematic relative">
+        <div class="hero-content">
+          <div class="status-badge reveal-up">
+            <span class="status-dot"></span>
+            <span>Infraestrutura de IA para organizações modernas</span>
+          </div>
+          <h1 class="hero-title reveal-up delay-1">
+            A engenharia autônoma<br />por trás das empresas do
+            <span class="gradient-text">amanhã.</span>
+          </h1>
+          <p class="hero-desc reveal-up delay-2">
+            Projetamos sistemas corporativos inteligentes que conectam dados,
+            automação e agentes de IA para transformar operações em plataformas
+            autônomas.
+          </p>
+          <div class="hero-cta reveal-up delay-3">
+            <a href="#arquitetura" class="btn-premium magnetic"
+              >Descobrir Arquitetura <i class="fa-solid fa-arrow-down ms-2"></i
+            ></a>
+          </div>
+        </div>
+
+        <div class="hero-visual-anchor reveal-up delay-4">
+          <div class="data-stream-line"></div>
+        </div>
+      </section>
+
+      <!-- Narrative Section -->
+      <section class="story-section relative" id="narrativa">
+        <div class="container">
+          <div class="story-grid">
+            <div class="story-text reveal-left">
+              <h2 class="section-heading">
+                O fim das operações manuais e de sistemas isolados.
+              </h2>
+              <p class="section-body">
+                Corporações perdem milhões em latência comunicacional e tarefas
+                repetitivas. A Automazy reescreve a lógica de negócios da sua
+                empresa orquestrando
+                <strong class="text-white">agentes de IA</strong> que tomam
+                decisões, atualizam bases de dados e se comunicam em
+                milissegundos.
+              </p>
+              <p class="section-body mt-4">
+                Em nossa visão, o trabalho humano deve ser estritamente
+                estratégico. A máquina cuida da execução implacável.
+              </p>
+            </div>
+            <div class="story-visual reveal-right">
+              <div id="ai-core-container" class="ai-core-container"></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Arquitetura Digital Corporativa -->
+      <section class="architecture-section relative" id="arquitetura">
+        <div class="container container-wide">
+          <div class="section-header-center reveal-up">
+            <h2 class="section-heading text-center">
+              Arquitetura Digital Corporativa
+            </h2>
+            <p class="section-subheading text-center">
+              Um fluxo contínuo e inteligente. Veja como os dados viajam e
+              decisões são tomadas na velocidade da luz em um ecossistema
+              integrado.
+            </p>
+          </div>
+
+          <div class="architecture-flow reveal-up delay-1">
+            <div class="flow-node">
+              <div class="node-icon"><i class="fa-solid fa-database"></i></div>
+              <h4>Dados & CRM</h4>
+              <p>
+                O cérebro corporativo. Histórico de clientes, contratos e
+                inventário.
+              </p>
+            </div>
+
+            <div class="flow-connector">
+              <div class="flow-animated-line"></div>
+            </div>
+
+            <div class="flow-node highlight-node">
+              <div class="node-glow"></div>
+              <div class="node-icon"><i class="fa-solid fa-microchip"></i></div>
+              <h4>Agentes de IA</h4>
+              <p>
+                Raciocínio lógico e execução com base no contexto em tempo real.
+              </p>
+            </div>
+
+            <div class="flow-connector">
+              <div class="flow-animated-line"></div>
+            </div>
+
+            <div class="flow-node">
+              <div class="node-icon"><i class="fa-solid fa-gears"></i></div>
+              <h4>Automação</h4>
+              <p>
+                Pipelines executivos. Disparo de ações, sistemas e fluxos de
+                e-mail.
+              </p>
+            </div>
+
+            <div class="flow-connector">
+              <div class="flow-animated-line"></div>
+            </div>
+
+            <div class="flow-node">
+              <div class="node-icon">
+                <i class="fa-solid fa-network-wired"></i>
+              </div>
+              <h4>Sistemas Empresariais</h4>
+              <p>
+                Integração com ecossistema atual. Operação consolidada 24/7/365.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Ecossistema Orbital -->
+      <section class="ecosystem-section relative" id="ecossistema">
+        <div class="container">
+          <div class="story-grid reverse">
+            <div class="story-visual reveal-left">
+              <div class="orbital-diagram">
+                <div class="orbit-center">
+                  <img
+                    src="assets/logo_transparent.png"
+                    alt="Automazy"
+                    class="orbit-logo"
+                  />
+                  <span class="orbit-title text-accent">Núcleo Automazy</span>
+                </div>
+                <!-- Orbital Rings set to 140, 210, 280 radii -->
+                <div class="ring" style="width: 280px; height: 280px"></div>
+                <div class="ring" style="width: 420px; height: 420px"></div>
+                <div class="ring" style="width: 560px; height: 560px"></div>
+
+                <!-- Satellites -->
+                <!-- Satellites perfectly scaled -->
+                <div class="satellite sat-1">
+                  <i class="fa-solid fa-id-card"></i>
+                  <span>CRM Inteligente</span>
+                  <div class="sat-tooltip">
+                    Sincronização passiva. O CRM atua como banco de dados em
+                    tempo real para as IAs.
+                  </div>
+                </div>
+                <div class="satellite sat-2">
+                  <i class="fa-solid fa-microchip"></i>
+                  <span>Agentes de IA</span>
+                  <div class="sat-tooltip">
+                    Mentes autônomas. Lógica matemática para vendas, atendimento
+                    e execução operacionais.
+                  </div>
+                </div>
+                <div class="satellite sat-3">
+                  <i class="fa-solid fa-gears"></i>
+                  <span>Automação</span>
+                  <div class="sat-tooltip">
+                    Pipelines imutáveis. Transferindo decisões corporativas na
+                    velocidade dos impulsos elétricos.
+                  </div>
+                </div>
+                <div class="satellite sat-4">
+                  <i class="fa-solid fa-database"></i>
+                  <span>Dados Logísticos</span>
+                  <div class="sat-tooltip">
+                    Matrizes transacionais conectando ERP a Analytics no core
+                    autônomo.
+                  </div>
+                </div>
+                <div class="satellite sat-5">
+                  <i class="fa-solid fa-network-wired"></i>
+                  <span>Integrações B2B</span>
+                  <div class="sat-tooltip">
+                    Fluxos de disparo entre sistemas empresariais via APIs
+                    dinâmicas e criptografadas.
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="story-text reveal-right">
+              <h2 class="section-heading">
+                Um ecossistema cognitivo corporativo.
+              </h2>
+              <p class="section-body">
+                Isolamento é ineficiência. Estruturamos os processos
+                operacionais de modo que o
+                <strong>Agente de Vendas</strong> colete um lead, converse,
+                qualifique e envie os dados perfeitamente organizados para o
+                <strong>CRM Inteligente</strong>.
+              </p>
+              <p class="section-body mt-4">
+                Simultaneamente, módulos de <strong>Analytics</strong> processam
+                essas intenções, e agentes de
+                <strong>Automação de Marketing</strong> calibram campanhas
+                futuras sem que nenhum humano precise intervir. Uma malha
+                orquestrada impecável.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- O Método (Sticky Scroll) -->
+      <section class="method-sticky-section relative" id="metodo">
+        <div class="container container-wide sticky-container">
+          <div class="sticky-sidebar reveal-left">
+            <h2 class="section-heading">O Método Automazy</h2>
+            <p class="section-body">
+              Não entregamos softwares de prateleira genéricos. Realizamos uma
+              intervenção de engenharia profunda no seu modelo atual de
+              negócios.
+            </p>
+            <div class="sticky-progress-bar">
+              <div class="progress-fill" id="method-progress"></div>
+            </div>
+          </div>
+
+          <div class="scrolling-content">
+            <div class="method-block reveal-up">
+              <div class="method-serial">01.</div>
+              <h3 class="method-title">Diagnóstico Inteligente</h3>
+              <p class="method-desc">
+                Imersão nas suas operações. Mapeamos fluxos de dados, gargalos e
+                detectamos ineficiências onde agentes de IA injetarão escala.
+              </p>
+            </div>
+            <div class="method-block reveal-up">
+              <div class="method-serial">02.</div>
+              <h3 class="method-title">Arquitetura de Automação</h3>
+              <p class="method-desc">
+                Engenheiros desenham a topologia. Decidimos as integrações
+                essenciais e a infraestrutura de IA necessária para suportar a
+                carga.
+              </p>
+            </div>
+            <div class="method-block reveal-up">
+              <div class="method-serial">03.</div>
+              <h3 class="method-title">Implementação de Sistemas</h3>
+              <p class="method-desc">
+                Construção ativa. Desenvolvemos fluxos hiper-complexos,
+                construímos modelos e fundimos nossos agentes dentro da sua
+                organização.
+              </p>
+            </div>
+            <div class="method-block reveal-up">
+              <div class="method-serial">04.</div>
+              <h3 class="method-title">Escala e Otimização</h3>
+              <p class="method-desc">
+                Lançamento. Analisamos latência e sucesso das resoluções,
+                realizando fine-tuning contínuo para garantir eficiência
+                sistêmica implacável.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Infraestrutura --->
+      <section class="infrastructure-section relative" id="infraestrutura">
+        <div class="container">
+          <div class="section-header-center reveal-up">
+            <h2 class="section-heading text-center">
+              Fundação Computacional Inabalável
+            </h2>
+            <p class="section-subheading text-center">
+              Nossas implantações possuem grau empresarial intransigente.
+              Construímos sobre as tecnologias de arquitetura mais sólidas do
+              planeta.
+            </p>
+          </div>
+
+          <div class="bento-grid">
+            <div class="bento-item bento-large reveal-up delay-1">
+              <div class="bento-bg aws-bg"></div>
+              <div class="bento-content">
+                <span class="iconify bento-icon" data-icon="logos:aws"></span>
+                <h3>Infraestrutura baseada em AWS</h3>
+                <p>
+                  Automações críticas publicadas em arquiteturas Cloud de alta
+                  resiliência, utilizando Amazon Web Services para garantir
+                  Uptime absoluto, processamento elástico e proteção imbatível.
+                </p>
+              </div>
+            </div>
+            <div class="bento-item reveal-up delay-2">
+              <div class="bento-content">
+                <i class="fa-solid fa-lock bento-icon text-accent"></i>
+                <h3>Segurança Corporativa</h3>
+                <p>
+                  Compliance, criptografia end-to-end e redes privadas virtuais.
+                  Seus dados corporativos permanecem bloqueados e protegidos.
+                </p>
+              </div>
+            </div>
+            <div class="bento-item reveal-up delay-3">
+              <div class="bento-content">
+                <i class="fa-solid fa-stopwatch bento-icon text-accent"></i>
+                <h3>Performance em Tempo Real</h3>
+                <p>
+                  Workflows assíncronos projetados meticulosamente para executar
+                  milhões de tarefas, recuperando falhas sem intervenção.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Parceiros e Tech Stack -->
+      <section class="tech-marquee-section relative">
+        <div class="container mb-4 text-center reveal-up">
+          <h4 class="tech-stack-title text-accent">
+            Infraestrutura baseada nas tecnologias mais avançadas do planeta.
+          </h4>
+        </div>
+        <div class="fade-edges"></div>
+        <div class="marquee-inner">
+          <div class="tech-item item-openai">
+            <span class="iconify" data-icon="logos:openai-icon"></span>
+            <span class="tech-name">OpenAI</span>
+          </div>
+          <div class="tech-item item-anthropic">
+            <span class="iconify" data-icon="logos:anthropic-icon"></span>
+            <span class="tech-name">Anthropic</span>
+          </div>
+          <div class="tech-item item-gemini">
+            <span class="iconify" data-icon="logos:google-gemini"></span>
+            <span class="tech-name">Gemini</span>
+          </div>
+          <div class="tech-item item-aws">
+            <span class="iconify" data-icon="logos:aws"></span>
+            <span class="tech-name">AWS Cloud</span>
+          </div>
+          <div class="tech-item item-n8n">
+            <span class="iconify" data-icon="logos:n8n"></span>
+            <span class="tech-name">n8n Automation</span>
+          </div>
+
+          <!-- Duplicate -->
+          <div class="tech-item item-openai">
+            <span class="iconify" data-icon="logos:openai-icon"></span>
+            <span class="tech-name">OpenAI</span>
+          </div>
+          <div class="tech-item item-anthropic">
+            <span class="iconify" data-icon="logos:anthropic-icon"></span>
+            <span class="tech-name">Anthropic</span>
+          </div>
+          <div class="tech-item item-gemini">
+            <span class="iconify" data-icon="logos:google-gemini"></span>
+            <span class="tech-name">Gemini</span>
+          </div>
+          <div class="tech-item item-aws">
+            <span class="iconify" data-icon="logos:aws"></span>
+            <span class="tech-name">AWS Cloud</span>
+          </div>
+          <div class="tech-item item-n8n">
+            <span class="iconify" data-icon="logos:n8n"></span>
+            <span class="tech-name">n8n Automation</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- Final CTA Cinematic -->
+      <section class="final-cta-section relative" id="contato">
+        <div class="cta-background"></div>
+        <div class="container text-center reveal-up">
+          <h2 class="section-heading h-mega">
+            Sua corporação programada para liderar globalmente.
+          </h2>
+          <p class="section-subheading text-center opacity-80 mt-4 mb-5">
+            Engenharia autônoma para negócios que buscam vantagens competitivas
+            absurdas.<br />Implante ecossistemas de IA que escalarão seu
+            negócio.
+          </p>
+          <div class="flex-center">
+            <a href="#" class="btn-premium magnetic"
+              >Agendar Conversa Técnica</a
+            >
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+      <div class="container">
+        <div class="footer-grid">
+          <div class="footer-brand">
+            <img
+              src="assets/logo_transparent.png"
+              alt="Automazy"
+              class="footer-logo"
+            />
+            <p class="footer-desc mt-4">
+              Consultoria global em Inteligência Artificial. Projetando
+              infraestruturas e arquiteturas tecnológicas conectadas que escalam
+              corporações silenciosamente.
+            </p>
+            <div class="social-nav mt-4">
+              <a href="#"><i class="fa-brands fa-linkedin"></i></a>
+              <a href="#"><i class="fa-brands fa-x-twitter"></i></a>
+              <a href="#"><i class="fa-brands fa-github"></i></a>
+            </div>
+          </div>
+          <div class="footer-links">
+            <h4>Engenharia</h4>
+            <ul>
+              <li><a href="#">Redes de Agentes</a></li>
+              <li><a href="#">Governança de IA</a></li>
+              <li><a href="#">Automação AWS</a></li>
+              <li><a href="#">Integração ERP/CRM</a></li>
+            </ul>
+          </div>
+          <div class="footer-links">
+            <h4>Corporativo</h4>
+            <ul>
+              <li><a href="#">Casos de Sucesso</a></li>
+              <li><a href="#">Métodos de Implantação</a></li>
+              <li><a href="#">Contatos Executivos</a></li>
+            </ul>
+          </div>
+          <div class="footer-links">
+            <h4>Legal</h4>
+            <ul>
+              <li><a href="#">Termos de Conformidade</a></li>
+              <li><a href="#">Acordos de Serviço</a></li>
+              <li><a href="#">Políticas de Dados</a></li>
+            </ul>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <span class="copyright"
+            >© 2026 Automazy Enterprise AI. Engenharia Autônoma.</span
+          >
+          <span class="status-indicator"
+            ><i class="fa-solid fa-circle text-accent pulse-sm"></i> Todos os
+            Sistemas Online</span
+          >
+        </div>
+      </div>
+    </footer>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>
